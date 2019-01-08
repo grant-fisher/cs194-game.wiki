@@ -2,7 +2,7 @@
 
 ## Contributors
 
-* Will Lauer (add Will's github link here)
+* Will Lauer [willlauer](https://github.com/willlauer)
 * Grant Fisher [grant-fisher](https://github.com/grant-fisher)
 ***
 
