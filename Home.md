@@ -1,6 +1,6 @@
 # Welcome to the cs194-game wiki! (replace this name with title of game)
 
-## Contributors:
+## Contributors
 
 * Will Lauer (add Will's github link here)
 * Grant Fisher [grant-fisher](https://github.com/grant-fisher)
@@ -14,5 +14,5 @@ Create a pretty sick video game that was enjoyable to program, test, and play
 This was fun. Play our game!
 
 ***
-Stanford University **|** Winter 2018-19 **|** Will Lauer (Computer Science) **|** Grant Fisher (Electrical Engineering)
+Stanford University **|** Winter 2018-19 **|** Will Lauer (B.S. Computer Science) **|** Grant Fisher (B.S. Electrical Engineering)
 ***
