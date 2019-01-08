@@ -5,6 +5,5 @@
 ### Initial experiments
 
 ### Finite State Machine
-
-##### Development
-##### State transitions
+* Development
+* State transitions
