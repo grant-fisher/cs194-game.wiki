@@ -13,3 +13,6 @@ Create a pretty sick video game that was enjoyable to program, test, and play
 ## Abstract
 This was fun. Play our game!
 
+***
+Stanford University **|** Winter 2018-19 **|** Will Lauer (Computer Science) **|** Grant Fisher (Electrical Engineering)
+***
