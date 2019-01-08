@@ -1,1 +1,0 @@
-Stanford University **|** Winter 2018-19 **|** Will Lauer (Computer Science) **|** Grant Fisher (Electrical Engineering)
