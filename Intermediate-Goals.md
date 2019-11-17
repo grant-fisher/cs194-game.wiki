@@ -9,10 +9,6 @@ November 30 Goals:
 * ~~Get camera to follow player~~
 * ~~Navigate to platforms not initially visible~~
 
-December 1 Goals (2018):
-* Implement parallax scrolling
-* Loop background ad infinitum
-
 December 1 Goals (2019):
 * Improve movement sharpness for player
 * Add documentation and standardize code style for clarity
