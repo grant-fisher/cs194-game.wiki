@@ -1,6 +1,6 @@
 ### High level software design
 
-We will use a proprietary state machine to handle behaviors for the player and for npcs and enemies. At each update step, the player state will be evaluated (running, climbing, jumping, etc) and the state machine will be alerted if an update is needed.
+We will use a proprietary state machine to handle behaviors for the player. At each update step, the player state will be evaluated (running, climbing, jumping, etc) and the state machine will be alerted if an update is needed.
 
 Each state will be backed by a coroutine, which is a C# feature that allows for pausing at different points within a function. This is modeled after the player class used in Celeste.
 
@@ -23,6 +23,8 @@ All physics updates are done in FixedUpdate(), which Unity calls once per physic
 
 
 ### Defining characters
+
+Enemies will be programmed with a pluggableAI interface with scriptable objects, to allow easy configuration of new behaviors, especially as these will not be as crucial to tune, and enabling rapid iteration is going to be more useful. See https://learn.unity.com/tutorial/5c515373edbc2a001fd5c79d for tutorial on scriptable objects. This is very similar to the state machine, but it makes it much easier to customize behaviors for different enemies.
 
 ### Defining the world
 
