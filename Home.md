@@ -7,11 +7,13 @@
 ***
 
 ## Goal
-Create a pretty sick video game that was enjoyable to program, test, and play
+Create a pretty sick video game that was enjoyable to program, test, and play.
+
+Emphasis on fluid and dynamic movement, interesting AI, and beautiful spritework.
 
 ***
 ## Abstract
-This was fun. Play our game!
+This is gonna be cool!
 
 ***
 Stanford University **|** Winter 2018-19 **|** Will Lauer (B.S. Computer Science) **|** Grant Fisher (B.S. Electrical Engineering)
