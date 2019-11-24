@@ -8,3 +8,5 @@ ActorBase
 ```
 
 ``ActorNPC`` has AI and Priorities
+
+All classes that inherit ``ActorBase`` utilize a StateMachine
